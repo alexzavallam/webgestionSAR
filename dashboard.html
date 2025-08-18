@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Dashboard | SAR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="container inner">
+    <div class="logo"><div class="logo-badge">🚁</div> SAR | Búsqueda y Rescate</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="incidentes.html">Incidentes</a>
+      <a href="equipo.html">Equipo</a>
+      <a href="reportar.html">Reportar</a>
+      <a href="noticias.html">Noticias</a>
+      <a href="contacto.html">Contacto</a>
+      <a class="cta" href="dashboard.html">Centro de Control</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container">
+    <h2>Centro de Control</h2>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <ul>
+          <li><a href="#">Incidentes</a></li>
+          <li><a href="#">Voluntarios</a></li>
+          <li><a href="#">Documentación</a></li>
+          <li><a href="#">Reportes</a></li>
+        </ul>
+      </aside>
+      <div>
+        <div class="grid grid-3">
+          <div class="card kpi"><div>🧭</div><div><div>Incidentes hoy</div><strong>5</strong></div></div>
+          <div class="card kpi"><div>🧑‍🚒</div><div><div>Voluntarios en terreno</div><strong>42</strong></div></div>
+          <div class="card kpi"><div>🕒</div><div><div>Tiempo mediano respuesta</div><strong>18 min</strong></div></div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <h3>Historial de misiones</h3>
+          <table class="table">
+            <thead><tr><th>Fecha</th><th>Tipo</th><th>Estado</th><th>Región</th></tr></thead>
+            <tbody>
+              <tr><td>2025-08-10</td><td>Montaña</td><td>Resuelto</td><td>Valparaíso</td></tr>
+              <tr><td>2025-08-12</td><td>Marítimo</td><td>En progreso</td><td>Coquimbo</td></tr>
+              <tr><td>2025-08-15</td><td>Urbano</td><td>Activo</td><td>RM</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container inner">
+    <div>
+      <strong>SAR | Búsqueda y Rescate</strong><br/>
+      Coordinación, respuesta y prevención en operaciones SAR.
+    </div>
+    <div>
+      <div class="tag">Tierra</div>
+      <div class="tag">Mar</div>
+      <div class="tag">Aire</div>
+    </div>
+    <div>© 2025 SAR. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+</body>
+</html>

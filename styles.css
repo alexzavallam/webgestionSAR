@@ -1,0 +1,61 @@
+
+:root{
+  --color-primary:#D32F2F;
+  --color-primary-600:#B71C1C;
+  --color-accent:#1565C0;
+  --color-text:#0F172A;
+  --color-muted:#475569;
+  --color-bg:#FFFFFF;
+  --color-bg-alt:#F8FAFC;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(15,23,42,0.08);
+  --gap:16px;
+  --container:1200px;
+  --font-title: 'Montserrat', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  --font-body: 'Open Sans', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:var(--font-body);color:var(--color-text);background:var(--color-bg);}
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+.header{position:sticky;top:0;background:#fff;border-bottom:1px solid #E2E8F0;z-index:1000}
+.header .inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800}
+.logo-badge{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--color-primary),var(--color-accent));display:grid;place-items:center;color:white;font-size:18px;box-shadow:var(--shadow)}
+nav a{margin:0 10px;text-decoration:none;color:#0f172a;font-weight:600;padding:8px 10px;border-radius:10px}
+nav a:hover{background:#F1F5F9}
+.cta{background:var(--color-primary);color:white;padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:var(--shadow)}
+.cta:hover{background:var(--color-primary-600)}
+.hero{background:linear-gradient(180deg,#fff,var(--color-bg-alt));padding:64px 0 40px}
+.hero h1{font-family:var(--font-title);font-size:44px;line-height:1.1;margin:0 0 12px}
+.hero p{color:var(--color-muted);max-width:700px}
+.grid{display:grid;gap:var(--gap)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:white;border:1px solid #E2E8F0;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.badge.activo{background:#fee2e2;color:#991b1b}
+.badge.progreso{background:#fef3c7;color:#92400e}
+.badge.resuelto{background:#dcfce7;color:#166534}
+.kpi{display:flex;align-items:center;gap:10px}
+.kpi strong{font-size:24px}
+.section{padding:40px 0}
+.section h2{font-family:var(--font-title);font-size:28px;margin:0 0 16px}
+.footer{background:#0f172a;color:#e2e8f0;margin-top:40px}
+.footer .inner{display:grid;gap:20px;padding:28px 0}
+.table{width:100%;border-collapse:separate;border-spacing:0 8px}
+.table th,.table td{text-align:left;padding:12px 14px;background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0}
+.table th{background:#F8FAFC}
+.map-mock{height:240px;border-radius:12px;background:repeating-linear-gradient(45deg,#e2e8f0,#e2e8f0 10px,#f8fafc 10px,#f8fafc 20px);display:grid;place-items:center;color:#64748b;font-weight:700;border:1px dashed #cbd5e1}
+.form label{display:block;margin:12px 0 6px;font-weight:700}
+.form input,.form textarea, .form select{width:100%;padding:12px 14px;border:1px solid #CBD5E1;border-radius:12px}
+.form button{margin-top:14px}
+.tag{display:inline-block;padding:6px 10px;border-radius:999px;background:#E2E8F0;margin-right:8px;font-size:12px}
+.notice{padding:14px;border:1px solid #BBF7D0;background:#F0FDF4;border-radius:12px}
+article h1{font-family:var(--font-title)}
+.sidebar{background:#fff;border:1px solid #E2E8F0;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+.dashboard{display:grid;grid-template-columns:260px 1fr;gap:16px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{margin:8px 0}
+aside a{text-decoration:none;color:#0f172a;font-weight:600}
+.mini-map{height:120px;border-radius:12px;background:repeating-linear-gradient(45deg,#e2e8f0,#e2e8f0 6px,#f8fafc 6px,#f8fafc 12px);display:grid;place-items:center;color:#64748b;font-weight:700;border:1px dashed #cbd5e1}
+@media (max-width:900px){ .grid-3{grid-template-columns:1fr} .grid-2{grid-template-columns:1fr} .dashboard{grid-template-columns:1fr} nav{display:none}}
