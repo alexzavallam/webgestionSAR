@@ -1,9 +1,29 @@
-# Web Gestion SAR
-Gestión Equipos de Busqueda y Rescate
+# Web Gestión SAR — Prototype
 
-Diseño web para la gestión de equipos de Busquedas y Rescate en montaña y mar.
-La idea es poder mejorar la integridad de los equipos de SAR, donde se utilizan herramientas técnologicas,
-como notificaciones, info a los rescatistas a traves de una app.
+A front-end prototype exploring digital support for search-and-rescue (SAR) team coordination, incident information and prevention communications.
 
-Espero tener un buen feedback para seguir mejorando esta herramienta creada para agrupaciones de voluntarios y a si que estos equipos realizen los
-rescates con eficiencia.
+## Purpose
+
+The project explores interface concepts for volunteer SAR organizations operating in mountain, maritime and other environments.
+
+## Current scope
+
+This repository is a static HTML/CSS prototype. Interface elements, incident examples, counters, coordinates and map areas may be illustrative or simulated. They must not be interpreted as live operational information.
+
+## Important operational limitation
+
+**This prototype is not an emergency dispatch system and must not be used to activate, coordinate or close a real rescue operation.** It does not establish authenticated users, verified live location, dispatch workflows, secure audit trails or reliable real-time synchronization.
+
+Do not enter personal, medical, location-sensitive or operationally confidential information.
+
+## Run locally
+
+Open `index.html` in a browser. The project uses local HTML and CSS files; consult individual pages for their dependencies and navigation.
+
+## Future development considerations
+
+Before any operational use, the system would require a reviewed architecture for authentication and role-based access, data protection, audit logging, resilient communications, location validation, backups, incident lifecycle controls and documented testing with the responsible organization.
+
+## Author
+
+Alex Zavalla — https://github.com/alexzavallam
